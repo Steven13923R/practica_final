@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Models/">
+    <File Path="Aspirante.cs" />
+    <File Path="TipoBeca.cs" />
+  </Folder>
+  <Project Path="SistemaBecas.csproj" Id="93e4367e-588e-41d5-bbef-785c3d0cf92d" />
+</Solution>

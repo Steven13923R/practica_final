@@ -1,0 +1,7 @@
+SistemaWindowForm/bin/
+SistemaWindowForm/obj/
+SistemaWindowForm/*.user
+SistemaWindowForm/App.config
+SistemaPHP/config.php
+*.log
+.vscode/

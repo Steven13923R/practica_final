@@ -1,0 +1,20 @@
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.csproj.AssemblyReference.cache
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.FormRegistroAspirante.resources
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.Properties.Resources.resources
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.csproj.GenerateResource.cache
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.csproj.CoreCompileInputs.cache
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\bin\Debug\SistemaBecas.exe.config
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\bin\Debug\SistemaBecas.exe
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\bin\Debug\SistemaBecas.pdb
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.exe
+C:\Users\quint\OneDrive\Escritorio\3 SOFTWARE\JAVIER MINEROS\MODULO 2\Practica Final\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.pdb
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\bin\Debug\SistemaBecas.exe.config
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\bin\Debug\SistemaBecas.exe
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\bin\Debug\SistemaBecas.pdb
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.FormRegistroAspirante.resources
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.Properties.Resources.resources
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.exe
+C:\Users\User\Downloads\Practica-Final-Becas-Navas-main\Practica-Final-Becas-Navas-main\WINDOWS FORM\SistemaBecas\obj\Debug\SistemaBecas.pdb

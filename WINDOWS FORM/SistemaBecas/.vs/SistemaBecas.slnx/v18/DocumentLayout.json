@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|c:\\users\\user\\downloads\\practica-final-becas-navas-main\\practica-final-becas-navas-main\\windows form\\sistemabecas\\formregistroaspirante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|solutionrelative:formregistroaspirante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\formregistroaspirante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|solutionrelative:formregistroaspirante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|Models{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\Aspirante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|Models{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|solutionrelative:Aspirante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E4367E-588E-41D5-BBEF-785C3D0CF92D}|SistemaBecas.csproj|solutionrelative:conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|Models{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\TipoBeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|Models{7E5E3D99-03B0-3438-6A3D-D9E8D97DA366}|solutionrelative:TipoBeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormRegistroAspirante.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\FormRegistroAspirante.cs",
+              "RelativeDocumentMoniker": "FormRegistroAspirante.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\FormRegistroAspirante.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormRegistroAspirante.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:44:28.504Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormRegistroAspirante.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\FormRegistroAspirante.cs",
+              "RelativeDocumentMoniker": "FormRegistroAspirante.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\FormRegistroAspirante.cs",
+              "RelativeToolTip": "FormRegistroAspirante.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAADwv1IBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T14:58:15.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "conexion.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\conexion.cs",
+              "RelativeDocumentMoniker": "conexion.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\conexion.cs",
+              "RelativeToolTip": "conexion.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T14:13:40.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Aspirante.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\Aspirante.cs",
+              "RelativeDocumentMoniker": "Aspirante.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\Aspirante.cs",
+              "RelativeToolTip": "Aspirante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T03:09:37.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-13T03:44:41.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TipoBeca.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\TipoBeca.cs",
+              "RelativeDocumentMoniker": "TipoBeca.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Practica-Final-Becas-Navas-main\\Practica-Final-Becas-Navas-main\\WINDOWS FORM\\SistemaBecas\\TipoBeca.cs",
+              "RelativeToolTip": "TipoBeca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T03:09:41.672Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
